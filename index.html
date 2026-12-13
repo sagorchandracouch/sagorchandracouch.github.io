@@ -15,7 +15,7 @@
   <div class="noise" aria-hidden="true"></div>
   <header class="site-header">
     <nav class="navbar container" aria-label="Main navigation">
-      <a class="logo" href="#home" aria-label="Sagor home">SC<span>.</span></a>
+      <a class="logo" href="#home" aria-label="Sagor home">SCK<span>-61</span></a>
       <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
       <ul class="nav-links">
         <li><a href="#home" class="active-link">Home</a></li>
@@ -26,7 +26,7 @@
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">☼</button>
+      <a class="nav-contact" href="#contact"><span aria-hidden="true">✉</span> Contact Me</a>
     </nav>
   </header>
 
@@ -35,20 +35,19 @@
       <div class="container hero-grid">
         <div class="hero-content reveal">
           <p class="eyebrow">COMPUTER SCIENCE & ENGINEERING</p>
-          <p class="hello">HELLO, I'M</p>
+          <p class="hello">HELLO, I'M SAGOR</p>
           <h1>Sagor Chandra<br><span>Couch.</span></h1>
           <h2>CSE Student <span class="hero-university">at Southeast University</span></h2>
-          <p class="hero-description">A Computer Science and Engineering student at Southeast University, interested in software development, programming and building practical solutions with technology.</p>
+          <p class="hero-description">Aspiring Software Engineer, passionate about technology, problem solving and building practical solutions.</p>
           <div class="hero-actions">
             <a href="#projects" class="button button-primary">Explore my work <span>↗</span></a>
             <a href="#contact" class="button button-ghost">Let's talk</a>
-            <a href="cv.pdf" class="button button-ghost" download>Download CV <span>↓</span></a>
           </div>
         </div>
         <div class="hero-visual reveal">
+          <div class="portrait-backdrop" aria-hidden="true"><span class="portrait-orbit orbit-a"></span><span class="portrait-orbit orbit-b"></span><span class="portrait-glow"></span></div>
           <div class="profile-frame">
-            <img class="profile-photo" src="profile.png" alt="Sagor Chandra Couch wearing a black suit">
-            <div class="frame-caption"><span>SAGOR CHANDRA COUCH</span><span>CSE STUDENT</span></div>
+            <img class="profile-photo" src="profile.png" alt="Portrait of Sagor Chandra Couch">
           </div>
         </div>
       </div>
@@ -56,13 +55,20 @@
     </section>
 
     <div class="tech-strip" aria-label="Technology interests">
-      <div class="container tech-strip-inner"><span>ALWAYS LEARNING</span><b>JAVA</b><i>✳</i><b>PYTHON</b><i>✳</i><b>WEB</b><i>✳</i><b>DATABASES</b><i>✳</i><b>NETWORKING</b></div>
+      <div class="container tech-strip-inner">
+        <div class="tech-item"><svg class="tech-logo java-logo" viewBox="0 0 48 48" aria-hidden="true"><path d="M25 5c-8 7 9 8 0 15M19 11c-7 6 8 7 1 12"/><path d="M12 29h23c-1 8-5 11-12 11s-10-3-11-11Zm23 2h4c0 5-3 7-8 7"/><path d="M9 43h31"/></svg><span>JAVA</span></div>
+        <div class="tech-item"><svg class="tech-logo python-logo" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5c-9 0-10 4-10 10v6h15v3H11c-5 0-7 4-7 10s3 9 8 9h6v-7c0-5 4-8 9-8h7c4 0 6-3 6-7v-6c0-7-5-10-16-10Z"/><path d="M24 43c9 0 10-4 10-10v-6H19v-3h18c5 0 7-4 7-10s-3-9-8-9h-6v7c0 5-4 8-9 8h-7c-4 0-6 3-6 7v6c0 7 5 10 16 10Z"/></svg><span>PYTHON</span></div>
+        <div class="tech-item"><svg class="tech-logo web-logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M6 24h36M24 6c6 6 8 12 8 18s-2 12-8 18c-6-6-8-12-8-18s2-12 8-18Z"/></svg><span>WEB</span></div>
+        <div class="tech-item"><svg class="tech-logo database-logo" viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="10" rx="16" ry="6"/><path d="M8 10v27c0 4 7 7 16 7s16-3 16-7V10M8 23c0 4 7 7 16 7s16-3 16-7M8 36c0 4 7 7 16 7s16-3 16-7"/></svg><span>DATABASES</span></div>
+        <div class="tech-item"><svg class="tech-logo network-logo" viewBox="0 0 48 48" aria-hidden="true"><g><path d="M24 8 10 18v14l14 8 14-8V18L24 8Zm0 0v17m-14-7 14 7 14-7M10 32l14-7 14 7"/></g><circle cx="24" cy="8" r="3"/><circle cx="10" cy="18" r="3"/><circle cx="38" cy="18" r="3"/><circle cx="10" cy="32" r="3"/><circle cx="38" cy="32" r="3"/><circle cx="24" cy="40" r="3"/><circle cx="24" cy="25" r="3"/></svg><span>NETWORKING</span></div>
+      </div>
     </div>
 
     <section id="about" class="about section-pad">
       <div class="container">
         <div class="section-heading reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious mind.<br><span>Practical ideas.</span></h2></div>
         <div class="about-grid">
+          <div class="about-photo-wrap reveal"><div class="about-photo-frame"><img src="profile.png" alt="Sagor Chandra Couch"></div><span class="about-photo-label">SAGOR CHANDRA COUCH · SEU</span></div>
           <div class="about-copy reveal">
             <p class="lead">I'm Sagor, a Computer Science and Engineering student who enjoys understanding how technology works and using it to solve practical problems.</p>
             <p>I study Computer Science and Engineering at Southeast University, Bangladesh. I enjoy learning programming languages, solving problems and developing practical projects. My goal is to become a professional software engineer and keep improving my technical skills.</p>
@@ -72,9 +78,10 @@
             <div class="detail-row"><span>Full name</span><strong>Sagor Chandra Couch</strong></div>
             <div class="detail-row"><span>University</span><strong>Southeast University</strong></div>
             <div class="detail-row"><span>Department</span><strong>Computer Science & Engineering</strong></div>
-            <div class="detail-row"><span>Academic status</span><strong>Undergraduate student</strong></div>
+            <div class="detail-row"><span>Semester</span><strong>10th</strong></div>
             <div class="detail-row"><span>Graduation</span><strong>2027 (Expected)</strong></div>
             <div class="detail-row"><span>Email</span><strong><a href="mailto:sonatonsagor@gmail.com">sonatonsagor@gmail.com</a></strong></div>
+            <div class="detail-row"><span>Career goal</span><strong>Aspiring Software Engineer</strong></div>
           </div>
         </div>
       </div>
@@ -156,7 +163,12 @@
 
     <section id="contact" class="contact section-pad">
       <div class="container contact-grid">
-        <div class="contact-copy reveal"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make<br><span>something good.</span></h2><p>I'm always interested in learning, collaborating and exploring new opportunities. Feel free to send me a message.</p><a class="email-link" href="mailto:sonatonsagor@gmail.com">sonatonsagor@gmail.com ↗</a><p class="location-line">BASED IN BANGLADESH</p></div>
+        <div class="contact-copy reveal"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make<br><span>something good.</span></h2><p>I'm always interested in learning, collaborating and exploring new opportunities. Feel free to send me a message.</p><a class="email-link" href="mailto:sonatonsagor@gmail.com">sonatonsagor@gmail.com ↗</a>
+          <div class="social-buttons" aria-label="Social profiles">
+            <a class="social-button facebook-button" href="https://www.facebook.com/profile.php?id=61581316254540" target="_blank" rel="noopener noreferrer" aria-label="Visit Sagor on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.3V13h2.8v8h3.4Z"/></svg><span>Facebook</span></a>
+            <span class="social-button whatsapp-button" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.7a8 8 0 0 1-11.8 7L4 20l1.3-4A8 8 0 1 1 20 11.7Z"/><path d="M9 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .7.5.9 1.3 1.6 2.2 2.1.3.2.5.2.7-.1l.8-.9c.2-.2.4-.3.7-.2l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.7 1.5-.5.5-1.2.7-2 .6-1.1-.1-2.5-.8-3.8-1.9-1.2-1.1-2.1-2.4-2.3-3.5-.2-.9 0-1.6.5-2.4Z"/></svg></span>
+          </div>
+          <p class="location-line">BASED IN BANGLADESH</p></div>
         <form id="contact-form" class="contact-form reveal">
           <label for="sender-name">Your name</label><input type="text" id="sender-name" name="name" placeholder="Enter your name" required>
           <label for="sender-email">Your email</label><input type="email" id="sender-email" name="email" placeholder="you@example.com" required>
@@ -169,7 +181,7 @@
     </section>
   </main>
 
-  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">SC<span>.</span></a><p>© <span id="year"></span> Sagor Chandra Couch. All rights reserved.</p><a href="#home">BACK TO TOP ↑</a></div></footer>
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">SCK<span>-61</span></a><p>© <span id="year"></span> Sagor Chandra Couch. All rights reserved.</p><a href="#home">BACK TO TOP ↑</a></div></footer>
 
   <div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-content"><button class="modal-close" type="button" aria-label="Close dialog">×</button><p class="eyebrow">PROJECT DETAILS</p><h2 id="modal-title"></h2><p id="modal-description"></p><div class="modal-extra" id="modal-extra"></div></div>

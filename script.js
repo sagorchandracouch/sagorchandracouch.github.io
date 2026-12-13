@@ -141,34 +141,9 @@ document.addEventListener("keydown", event => {
   if (event.key === "Escape") closeProject();
 });
 
-// Light/dark theme with safe storage fallback
-const themeToggle = $("#theme-toggle");
-const storageKey = "sagor-portfolio-theme-v6";
-
-function setTheme(theme) {
-  document.body.classList.toggle("dark-theme", theme === "dark");
-  if (themeToggle) {
-    themeToggle.textContent = theme === "dark" ? "☼" : "☾";
-    themeToggle.setAttribute("aria-label", theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
-    themeToggle.title = theme === "dark" ? "Switch to light theme" : "Switch to dark theme";
-  }
-}
-
-let savedTheme = "light";
-try {
-  savedTheme = localStorage.getItem(storageKey) || "light";
-} catch (error) {
-  // Storage may be disabled; the page still works with the default theme.
-}
-setTheme(savedTheme);
-
-if (themeToggle) {
-  themeToggle.addEventListener("click", () => {
-    const nextTheme = document.body.classList.contains("dark-theme") ? "light" : "dark";
-    setTheme(nextTheme);
-    try { localStorage.setItem(storageKey, nextTheme); } catch (error) { /* Ignore storage errors. */ }
-  });
-}
+// Fixed dark navy / electric-blue visual theme.
+document.body.classList.remove("light-theme");
+document.body.classList.add("dark-theme");
 
 // Small typing effect
 const typingTarget = $("#typing-text");
